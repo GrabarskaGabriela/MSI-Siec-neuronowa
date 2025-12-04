@@ -1,0 +1,23 @@
+{
+  "name": "fruit-recognizer",
+  "version": "0.1.0",
+  "description": "Desktop fruit recognition app (Electron + ONNX Runtime)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "electron": "^26.0.0",
+    "jimp": "^0.16.1",
+    "onnxruntime-node": "^1.16.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.0.0",
+    "axios": "^1.6.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
